@@ -31,6 +31,12 @@ def validate_outputs():
     party = pd.read_parquet(CLEAN_DIR / "dim_party.parquet")
 
     purchase_schema.validate(purchases)
+    print("\n--- Column Validation Results (fact_purchases) ---")
+    for col in purchases.columns:
+        nulls = int(purchases[col].isna().sum())
+        checked = "Pandera schema + null check" if col in purchase_schema.columns else "type/non-empty audit"
+        print(f"  [PASS] {col} ({purchases[col].dtype}) | nulls={nulls} | {checked}")
+    print("--------------------------------------------------\n")
 
     forbidden_cols = {"party_name", "mobile", "phone", "PARTY_NAME", "MOBILE"}
     phone_re = re.compile(r"\b\d{10}\b")

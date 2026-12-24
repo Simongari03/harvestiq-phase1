@@ -1,4 +1,5 @@
 ﻿import re
+import hashlib
 import math
 from pathlib import Path
 import pandas as pd
@@ -74,6 +75,16 @@ def strip_pii_text(text: str) -> str:
     return re.sub(r"\b\d{10}\b", "[REDACTED]", str(text))
 
 
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open('rb') as fp:
+        for chunk in iter(lambda: fp.read(8192), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
 def load_and_clean():
     CLEAN_DIR.mkdir(parents=True, exist_ok=True)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -85,6 +96,7 @@ def load_and_clean():
     file_stats = []
     frames = []
 
+    checksums_before = {f.name: sha256_file(f) for f in csv_files}
     for f in csv_files:
         df = pd.read_csv(f, dtype=str)
         df.columns = [c.strip().upper() for c in df.columns]
@@ -235,6 +247,27 @@ def load_and_clean():
     ]
     for fname, cnt in file_stats:
         lines.append(f"| {fname} | {cnt} |")
+
+    checksums_after = {f.name: sha256_file(f) for f in csv_files}
+    checksum_ok = all(checksums_before[k] == checksums_after[k] for k in checksums_before)
+    assert checksum_ok, "Raw file checksum mismatch detected!"
+
+    dups_tests = quarantine[quarantine["status_reason"].str.contains("duplicate|test_row", na=False)]
+    dups_tests[["txn_no", "source_file", "txn_date", "status_reason"]].to_csv(
+        REPORTS_DIR / "duplicates_and_test_rows.csv", index=False
+    )
+
+    lines.extend([
+        "",
+        "## Raw File Integrity (SHA-256 Checksums)",
+        f"- **All raw files unchanged on disk:** `{'PASS' if checksum_ok else 'FAIL'}`",
+        "| File | SHA-256 (first 16 chars) | Match |",
+        "|---|---|---|",
+    ])
+    for fname, _ in file_stats:
+        h = checksums_before[fname][:16]
+        m = "PASS" if checksums_before[fname] == checksums_after[fname] else "FAIL"
+        lines.append(f"| `{fname}` | `{h}...` | {m} |")
 
     (REPORTS_DIR / "reconciliation.md").write_text("\n".join(lines), encoding="utf-8")
     print(f"Loaded {len(file_stats)} files ({total_raw} raw rows) -> "

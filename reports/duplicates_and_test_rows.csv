@@ -1,0 +1,57 @@
+txn_no,source_file,txn_date,status_reason
+SC10059,SCGP_kapas_2025_12.csv,2025-12-26,exact_duplicate; unit_converted_from_man; pct_deduction_2%
+SC10489,SCGP_kapas_2025_12.csv,2025-12-04,exact_duplicate; unit_converted_from_kg
+SC10263,SCGP_kapas_2025_12.csv,2025-12-26,exact_duplicate; unit_converted_from_man; blank_moisture_imputed_8pct
+SC10250,SCGP_kapas_2025_12.csv,2025-12-23,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl
+SC10253,SCGP_kapas_2025_12.csv,2025-12-30,exact_duplicate; rate_converted_man_to_qtl; pct_deduction_2%
+SC11154,SCGP_kapas_2026_01.csv,2026-01-26,exact_duplicate; unit_converted_from_man; blank_moisture_imputed_8pct; pct_deduction_1%
+SC10846,SCGP_kapas_2026_01.csv,2026-01-20,exact_duplicate; high_moisture_imputed_12pct
+SC10985,SCGP_kapas_2026_01.csv,2026-01-19,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; pct_deduction_2%
+SC10709,SCGP_kapas_2026_01.csv,2026-01-26,exact_duplicate; rate_converted_man_to_qtl; pct_deduction_2%
+SC11727,SCGP_kapas_2026_02.csv,2026-02-07,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; blank_moisture_imputed_8pct
+SC11459,SCGP_kapas_2026_02.csv,2026-02-03,exact_duplicate; unit_converted_from_man
+SC11360,SCGP_kapas_2026_02.csv,2026-07-02,exact_duplicate; unit_converted_from_man
+SC11440,SCGP_kapas_2026_02.csv,2026-02-18,exact_duplicate
+SC11591,SCGP_kapas_2026_02.csv,2026-02-26,exact_duplicate; unit_converted_from_man; pct_deduction_2%
+SC11660,SCGP_kapas_2026_02.csv,2026-02-22,exact_duplicate; rate_converted_man_to_qtl; blank_moisture_imputed_8pct
+SC12002,SCGP_kapas_2026_03.csv,2026-03-23,exact_duplicate; unit_converted_from_kg; rate_converted_man_to_qtl
+SC11778,SCGP_kapas_2026_03.csv,2026-03-05,exact_duplicate; rate_converted_man_to_qtl
+SC11889,SCGP_kapas_2026_03.csv,2026-03-22,exact_duplicate; unit_converted_from_man
+SC11881,SCGP_kapas_2026_03.csv,2026-03-29,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; high_moisture_imputed_12pct; pct_deduction_2%
+SC11855,SCGP_kapas_2026_03.csv,2026-03-19,exact_duplicate; unit_converted_from_kg; rate_converted_man_to_qtl
+SC11770,SCGP_kapas_2026_03.csv,2026-03-15,exact_duplicate; rate_converted_man_to_qtl
+SC12099,SCGP_kapas_2026_04.csv,2026-06-04,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl
+SC12158,SCGP_kapas_2026_04.csv,2026-04-30,exact_duplicate; unit_converted_from_man
+SC12154,SCGP_kapas_2026_04.csv,2026-04-26,exact_duplicate; unit_converted_from_man; high_moisture_imputed_12pct
+SC12162,SCGP_kapas_2026_04.csv,2026-04-13,exact_duplicate; rate_converted_man_to_qtl; blank_moisture_imputed_8pct
+SC12136,SCGP_kapas_2026_04.csv,2026-04-09,exact_duplicate; unit_converted_from_man; pct_deduction_2%
+SC12333,SCGP_kapas_2026_05.csv,2026-05-25,exact_duplicate; rate_converted_man_to_qtl; high_moisture_imputed_12pct; pct_deduction_1%
+SC12327,SCGP_kapas_2026_05.csv,2026-05-13,exact_duplicate; rate_converted_man_to_qtl
+SC12372,SCGP_kapas_2026_05.csv,2026-05-05,exact_duplicate; rate_converted_man_to_qtl
+SC12327,SCGP_kapas_2026_05.csv,2026-05-13,exact_duplicate; rate_converted_man_to_qtl
+SC12392,SCGP_kapas_2026_05.csv,2026-03-05,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; blank_moisture_imputed_8pct
+SC12327,SCGP_kapas_2026_05.csv,2026-05-13,exact_duplicate; rate_converted_man_to_qtl
+SC12422,SCGP_kapas_2026_06.csv,2026-06-01,exact_duplicate; unit_converted_from_man
+SC12444,SCGP_kapas_2026_06.csv,2026-06-17,exact_duplicate; rate_converted_man_to_qtl; blank_moisture_imputed_8pct; pct_deduction_1%
+SC12452,SCGP_kapas_2026_06.csv,2026-06-18,exact_duplicate; unit_converted_from_man; high_moisture_imputed_12pct; pct_deduction_1%
+SC12428,SCGP_kapas_2026_06.csv,2026-06-27,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; high_moisture_imputed_12pct; pct_deduction_1%
+SC12395,SCGP_kapas_2026_06.csv,2026-06-02,exact_duplicate; rate_converted_man_to_qtl; blank_moisture_imputed_8pct
+SC12576,SCGP_kapas_2026_07.csv,2026-07-31,exact_duplicate; unit_converted_from_kg
+SC12510,SCGP_kapas_2026_07.csv,2026-07-17,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl
+SC12518,SCGP_kapas_2026_07.csv,2026-07-18,exact_duplicate; high_moisture_imputed_12pct
+SC12649,SCGP_kapas_2026_08.csv,2026-11-08,exact_duplicate; pct_deduction_1%
+SC12795,SCGP_kapas_2026_08.csv,2026-08-20,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; high_moisture_imputed_12pct
+SC12669,SCGP_kapas_2026_08.csv,2026-08-14,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; high_moisture_imputed_12pct
+SC12728,SCGP_kapas_2026_08.csv,2026-08-15,exact_duplicate; blank_moisture_imputed_8pct
+SC12992,SCGP_kapas_2026_09.csv,2026-09-05,exact_duplicate; rate_converted_man_to_qtl; pct_deduction_1%
+SC13131,SCGP_kapas_2026_09.csv,2026-09-09,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; blank_moisture_imputed_8pct
+SC12921,SCGP_kapas_2026_09.csv,2026-09-26,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; blank_moisture_imputed_8pct
+SC13375,SCGP_kapas_2026_10.csv,2026-12-10,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl
+SC13311,SCGP_kapas_2026_10.csv,2026-10-11,exact_duplicate; unit_converted_from_man
+SC13438,SCGP_kapas_2026_10.csv,2026-10-10,exact_duplicate; rate_converted_man_to_qtl; high_moisture_imputed_12pct; pct_deduction_2%
+SC13476,SCGP_kapas_2026_10.csv,2026-10-15,exact_duplicate; rate_converted_man_to_qtl
+SC13502,SCGP_kapas_2026_10.csv,2026-10-18,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl; pct_deduction_1%
+SC14080,SCGP_kapas_2026_11.csv,2026-11-28,exact_duplicate; unit_converted_from_man; pct_deduction_2%
+SC13871,SCGP_kapas_2026_11.csv,2026-11-26,exact_duplicate; unit_converted_from_man; rate_converted_man_to_qtl
+SC13803,SCGP_kapas_2026_11.csv,2026-11-18,exact_duplicate; rate_converted_man_to_qtl
+SC14049,SCGP_kapas_2026_11.csv,2026-11-30,exact_duplicate; unit_converted_from_man; blank_moisture_imputed_8pct; pct_deduction_1%
